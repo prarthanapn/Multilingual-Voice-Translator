@@ -32,6 +32,16 @@ SARVAM_API_KEY=your_api_key_here
 streamlit run app.py
 ```
 
+## Deploy on Render
+1. Push this repo to GitHub.
+2. In Render, create a new **Web Service** and connect your GitHub repo.
+3. Use these settings:
+   - Build Command: `pip install -r requirements.txt`
+   - Start Command: `streamlit run app.py --server.port $PORT --server.address 0.0.0.0`
+4. Add an environment variable in Render:
+   - `SARVAM_API_KEY` = your API key
+5. Deploy.
+
 ## Notes
 - Audio files (`input_audio.wav`, `translated_audio.wav`) are generated at runtime and ignored by git.
 - Valid `speaker` values are enforced by the API; choose from the dropdown in the app.
