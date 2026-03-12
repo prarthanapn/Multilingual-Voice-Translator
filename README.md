@@ -8,6 +8,11 @@ A Streamlit app that records speech, transcribes it, translates it, and generate
 - Translation
 - Text-to-speech playback
 
+## Sarvam Services Used
+- Speech-to-Text (Saaras)
+- Translation API
+- Text-to-Speech (Bulbul)
+
 ## Setup
 
 ### 1) Create a virtual environment (optional)
